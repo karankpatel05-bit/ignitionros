@@ -1,0 +1,14 @@
+# ROS 2 workspace ignores
+build/
+install/
+log/
+.vscode/
+
+# Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Core dumps
+core.*
